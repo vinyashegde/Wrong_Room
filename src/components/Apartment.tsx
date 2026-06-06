@@ -513,7 +513,7 @@ export const Apartment: React.FC<ApartmentProps> = ({ activeAnomalyId, onSanityD
         </mesh>
         {/* Ceiling light source casting shadows */}
         <pointLight
-          castShadow
+          castShadow={activeLightIntensity > 0}
           intensity={activeLightIntensity * 1.35}
           color="#ffeedd"
           distance={20}

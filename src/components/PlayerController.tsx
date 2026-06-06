@@ -309,18 +309,21 @@ export const PlayerController: React.FC<PlayerControllerProps> = ({
     <>
       {!isMobile && <PointerLockControls ref={controlsRef} pointerSpeed={pointerSpeed} />}
       <primitive object={spotlightTarget} ref={spotlightTargetRef} />
-      <spotLight
-        ref={spotlightRef}
-        castShadow
-        intensity={flashlightOn ? 3.0 : 0}
-        distance={15}
-        angle={Math.PI / 6.0}
-        penumbra={0.65}
-        decay={1.6}
-        color="#fffaed"
-        shadow-mapSize={[512, 512]}
-        shadow-bias={-0.0015}
-      />
+      {flashlightOn && (
+        <spotLight
+          ref={spotlightRef}
+          castShadow
+          intensity={3.0}
+          distance={15}
+          angle={Math.PI / 6.0}
+          penumbra={0.65}
+          decay={1.6}
+          color="#fffaed"
+          shadow-mapSize={[512, 512]}
+          shadow-bias={-0.0015}
+          target={spotlightTargetRef.current || undefined}
+        />
+      )}
     </>
   );
 };
