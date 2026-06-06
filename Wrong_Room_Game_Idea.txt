@@ -1,0 +1,104 @@
+WRONG ROOM - GAME JAM GAME IDEA
+
+Genre: First Person Psychological Horror / Observation Game
+
+Core Concept: The player wakes up inside the same apartment every day.
+Something inside the apartment changes every round. The player must
+identify the anomaly before progressing.
+
+Main Gameplay Loop:
+
+Spawn inside apartment
+
+↓
+
+Explore apartment
+
+↓
+
+Find anomaly
+
+↓
+
+Interact with anomaly
+
+↓
+
+Correct? YES -> Next Day
+
+NO -> Restart
+
+Game Goal: Reach Day 10 without making mistakes.
+
+Apartment Layout: - Bedroom - Small Living Room - Kitchen Corner -
+Bathroom Door (optional)
+
+Keep environment small.
+
+Example Anomalies:
+
+Easy: - Chair rotated - Mug missing - Door opened - TV turned ON - Light
+turned OFF
+
+Medium: - Extra object appears - Picture changes - Object moved
+
+Hard: - Window view changes - Ceiling fan disappears - Wall color
+changes
+
+Core Systems Required:
+
+1.  First Person Controller
+
+2.  Interaction System Use raycasts to detect objects.
+
+3.  Anomaly Manager
+
+-   Disable previous anomaly
+-   Pick random anomaly
+-   Enable anomaly
+
+4.  Game Manager Track:
+
+-   Current day
+-   Success
+-   Failure
+
+Visual Style: - Low lighting - Slight horror atmosphere - Small
+apartment - Realistic sounds
+
+Audio Ideas: - Hum noises - Footsteps - Flickering electricity - Distant
+city sounds
+
+Suggested Development Timeline:
+
+Hours 1-6: - Build apartment - Setup movement
+
+Hours 6-12: - Interaction system
+
+Hours 12-20: - Anomaly system
+
+Hours 20-30: - Add anomalies
+
+Hours 30-40: - Audio and polish
+
+Hours 40-48: - Bug fixes - Export build
+
+Important Rules:
+
+-   Keep scope extremely small
+-   Reuse assets
+-   Avoid complex AI
+-   Avoid combat
+-   Polish > Features
+
+Possible Names:
+
+-   Wrong Room
+-   Something Changed
+-   The Same Room
+-   Did You Notice?
+-   Unfamiliar
+-   One More Day
+
+End Goal: Create a polished, small horror experience that players can
+finish in 10-20 minutes.
